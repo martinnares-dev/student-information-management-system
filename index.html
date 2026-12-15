@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Application Header -->
+    <header>
+        <h1>Student Information Management System</h1>
+        <p>Manage and organize student records.</p>
+    </header>
+
+    <main>
+
+        <!-- Dashboard Summary -->
+        <section>
+            <h2>Dashboard</h2>
+
+            <div>
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+        </section>
+
+        <!-- Add Student Form -->
+        <section>
+            <h2>Add Student</h2>
+
+            <form id="studentForm">
+
+                <label for="studentId">Student ID</label>
+                <input type="text" id="studentId"
+                    placeholder="Enter Student ID" required>
+
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName"
+                    placeholder="Enter Full Name" required>
+
+                <label for="course">Course</label>
+                <input type="text" id="course"
+                    placeholder="Enter Course" required>
+
+                <label for="yearLevel">Year Level</label>
+                <select id="yearLevel" required>
+                    <option value="">Select Year Level</option>
+                    <option value="1st Year">1st Year</option>
+                    <option value="2nd Year">2nd Year</option>
+                    <option value="3rd Year">3rd Year</option>
+                    <option value="4th Year">4th Year</option>
+                </select>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter Email Address" required>
+
+                <button type="submit">Add Student</button>
+
+            </form>
+        </section>
+
+        <!-- Student Records -->
+        <section>
+            <h2>Student Records</h2>
+
+            <!-- Search Student -->
+            <input
+                type="search"
+                id="searchStudent"
+                placeholder="Search student..."
+            >
+
+            <!-- Student Table -->
+            <table border="1">
+
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Full Name</th>
+                        <th>Course</th>
+                        <th>Year Level</th>
+                        <th>Email Address</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTableBody">
+                    <tr>
+                        <td colspan="6">No student records yet.</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
